@@ -1,0 +1,10 @@
+pdfminer.six
+PyPDF2
+openai              # if using OpenAI for summarization
+python-dotenv
+tqdm
+regex
+nltk
+spacy               # optional, for NER/tokenization
+transformers        # optional local summarization
+sentence-transformers  # optional for semantic search

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Universal Credit Act Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Universal Credit Act Analyzer</h1>
+    <label for="pdfInput">Upload PDF:</label>
+    <input type="file" id="pdfInput" accept="application/pdf">
+    <button id="uploadBtn">Upload & Analyze PDF</button>
+
+    <hr>
+
+
+    <div id="loader" class="hidden">Analyzing...</div>
+
+    <div id="output" class="hidden">
+
+        <h2>Summary</h2>
+        <pre id="summary"></pre>
+
+        <h2>Extracted Sections</h2>
+        <div id="sections"></div>
+
+        <h2>Rule Check Results</h2>
+        <div id="rules"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
